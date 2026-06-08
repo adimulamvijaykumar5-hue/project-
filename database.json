@@ -1,0 +1,401 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Premium Kaju Katli",
+      "category": "Sweets",
+      "price": 800,
+      "stock": 120,
+      "unit": "kg",
+      "shelfLifeDays": 15,
+      "expiryDate": "2026-06-22",
+      "thresholdStock": 20,
+      "batchNumber": "B-KJK-09",
+      "description": "Mouth-melting premium silver-foiled cashew sweets made with organic raw cashews and minimum sugar.",
+      "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p2",
+      "name": "Special Motichoor Ladoo",
+      "category": "Sweets",
+      "price": 450,
+      "stock": 15,
+      "unit": "kg",
+      "shelfLifeDays": 7,
+      "expiryDate": "2026-06-14",
+      "thresholdStock": 25,
+      "batchNumber": "B-MCL-11",
+      "description": "Soft, ghee-infused gram-flour pearls shaped into spherical traditional delights with saffron.",
+      "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p3",
+      "name": "Pure Ghee Mysore Pak",
+      "category": "Sweets",
+      "price": 600,
+      "stock": 75,
+      "unit": "kg",
+      "shelfLifeDays": 20,
+      "expiryDate": "2026-06-27",
+      "thresholdStock": 15,
+      "batchNumber": "B-MSP-04",
+      "description": "Traditional royal sweet of Karnataka crafted with rich aroma-filled desi ghee, gram flour, and sugar.",
+      "image": "https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p4",
+      "name": "Assorted Royal Dry Fruit Case",
+      "category": "Dry Fruits",
+      "price": 1200,
+      "stock": 65,
+      "unit": "box",
+      "shelfLifeDays": 180,
+      "expiryDate": "2026-12-05",
+      "thresholdStock": 15,
+      "batchNumber": "B-DFC-01",
+      "description": "Vibrant custom wood case packed with high-grade Almonds, Pistachios, Cashews, and dry seed and raisins mix.",
+      "image": "https://images.unsplash.com/photo-1596547609652-9cf5d8d76921?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p5",
+      "name": "Crispy Spicy Kara Boondi",
+      "category": "Snacks",
+      "price": 320,
+      "stock": 90,
+      "unit": "kg",
+      "shelfLifeDays": 45,
+      "expiryDate": "2026-07-22",
+      "thresholdStock": 30,
+      "batchNumber": "B-KBD-02",
+      "description": "Savoury and spiced deep-fried chickpea flour droplets punctuated with cashews and curry leaves.",
+      "image": "https://images.unsplash.com/photo-1601050690597-df056fb49785?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p6",
+      "name": "Baked Multi-grain Murukku",
+      "category": "Snacks",
+      "price": 380,
+      "stock": 50,
+      "unit": "kg",
+      "shelfLifeDays": 50,
+      "expiryDate": "2026-07-27",
+      "thresholdStock": 20,
+      "batchNumber": "B-MRK-18",
+      "description": "A healthy baked twist to the traditional south Indian crispy snack with rice flour, oats, ragi and sesame.",
+      "image": "https://images.unsplash.com/photo-1601050690597-df056fb49785?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p7",
+      "name": "Handmade Eco Clay Ganesha Idol",
+      "category": "Decorations",
+      "price": 499,
+      "stock": 45,
+      "unit": "pcs",
+      "shelfLifeDays": 3650,
+      "expiryDate": "2036-05-30",
+      "thresholdStock": 10,
+      "batchNumber": "B-GSH-02",
+      "description": "100% biodegradable clay Ganesha crafted by traditional potters. Hand-painted with natural water colors.",
+      "image": "https://images.unsplash.com/photo-1567591905632-9a59eed2615a?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p8",
+      "name": "Marigold Hangings & Mango Leaves Garland",
+      "category": "Decorations",
+      "price": 110,
+      "stock": 95,
+      "unit": "pcs",
+      "shelfLifeDays": 6,
+      "expiryDate": "2026-06-13",
+      "thresholdStock": 15,
+      "batchNumber": "B-GAR-99",
+      "description": "Fresh vibrant orange and yellow marigold garlands with sacred fresh mango leaves for gateway decoration.",
+      "image": "https://images.unsplash.com/photo-1567591905632-9a59eed2615a?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p9",
+      "name": "Solid Brass Peacock Diya (Large)",
+      "category": "Puja Items",
+      "price": 650,
+      "stock": 32,
+      "unit": "pcs",
+      "shelfLifeDays": 3650,
+      "expiryDate": "2036-05-30",
+      "thresholdStock": 5,
+      "batchNumber": "B-BDY-07",
+      "description": "Elegant polished brass oil lamp styled with a majestic peacock, bringing standard spiritual lighting to homes.",
+      "image": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p10",
+      "name": "Kashmiri Kesar (Saffron) 1g Pack",
+      "category": "Groceries",
+      "price": 350,
+      "stock": 12,
+      "unit": "pcs",
+      "shelfLifeDays": 730,
+      "expiryDate": "2028-06-01",
+      "thresholdStock": 20,
+      "batchNumber": "B-KSR-15",
+      "description": "Grade-A handpicked crimson Saffron stigmas directly sourced from the organic fields of Pampore, Kashmir.",
+      "image": "https://images.unsplash.com/photo-1596547609652-9cf5d8d76921?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p11",
+      "name": "Cold-Pressed Sesame Oil (Til Oil)",
+      "category": "Groceries",
+      "price": 310,
+      "stock": 110,
+      "unit": "L",
+      "shelfLifeDays": 360,
+      "expiryDate": "2027-06-02",
+      "thresholdStock": 25,
+      "batchNumber": "B-TSO-33",
+      "description": "Pure wooden-pressed gingelly oil, perfect for lighting lamps and rich culinary preparations.",
+      "image": "https://images.unsplash.com/photo-1524179091875-bf99a9a6af57?w=300&auto=format&fit=crop&q=60"
+    },
+    {
+      "id": "p12",
+      "name": "Camphor & Karpur Tablets Premium Pack",
+      "category": "Puja Items",
+      "price": 150,
+      "stock": 150,
+      "unit": "pcs",
+      "shelfLifeDays": 730,
+      "expiryDate": "2028-06-01",
+      "thresholdStock": 30,
+      "batchNumber": "B-CMP-05",
+      "description": "High-grade sootless pure camphor for divine daily pujas. Refined crystal composition.",
+      "image": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=300&auto=format&fit=crop&q=60"
+    }
+  ],
+  "combos": [
+    {
+      "id": "c1",
+      "name": "Shubh Diwali Premium Gift Chest",
+      "theme": "Diwali",
+      "products": [
+        {
+          "productId": "p1",
+          "quantity": 1
+        },
+        {
+          "productId": "p4",
+          "quantity": 1
+        },
+        {
+          "productId": "p9",
+          "quantity": 1
+        }
+      ],
+      "price": 2650,
+      "discountPrice": 2399,
+      "published": true,
+      "description": "Welcome goddess Lakshmi with our masterpiece royal gift chest containing Kaju Katli (1kg), Assorted Royal Dry Fruit box, and the heavy Solid Brass Peacock Diya.",
+      "promotionalText": "Elevate your festive gifting with exquisite premium collection of high-purity sweets and traditional home glow."
+    },
+    {
+      "id": "c2",
+      "name": "Utsav Ganesh Chaturthi Holy Bundle",
+      "theme": "Ganesh Chaturthi",
+      "products": [
+        {
+          "productId": "p2",
+          "quantity": 1
+        },
+        {
+          "productId": "p7",
+          "quantity": 1
+        },
+        {
+          "productId": "p12",
+          "quantity": 1
+        }
+      ],
+      "price": 1099,
+      "discountPrice": 949,
+      "published": true,
+      "description": "Curated with devotion, this pack includes Modak Ladoo (1kg), 100% Eco Clay Ganesha Idol, and premium pious camphor for your sacred Ganesh sthapana.",
+      "promotionalText": "An eco-conscious and blessed kit to celebrate Vinayaka Chaturthi in modern homes with ancient purity."
+    },
+    {
+      "id": "c3",
+      "name": "Dussehra Sweet & Crispy Royal Platter",
+      "theme": "Dussehra",
+      "products": [
+        {
+          "productId": "p1",
+          "quantity": 1
+        },
+        {
+          "productId": "p3",
+          "quantity": 1
+        },
+        {
+          "productId": "p5",
+          "quantity": 1
+        },
+        {
+          "productId": "p6",
+          "quantity": 1
+        }
+      ],
+      "price": 2100,
+      "discountPrice": 1850,
+      "published": true,
+      "description": "Savour the victory of good over evil with our delicious combo plate offering Premium Kaju Katli, Mysore Pak, Spicy Kara Boondi, and Baked Murukku.",
+      "promotionalText": "Double the sweetness and balance it with crunchy savouries, matching every family's festive craving perfectly."
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-101",
+      "customerName": "Rakesh Sharma",
+      "customerEmail": "rakesh.sharma@gmail.com",
+      "items": [
+        {
+          "id": "c1",
+          "name": "Shubh Diwali Premium Gift Chest",
+          "type": "combo",
+          "quantity": 1,
+          "price": 2399
+        }
+      ],
+      "totalAmount": 2399,
+      "status": "Delivered",
+      "orderType": "Individual",
+      "createdAt": "2026-06-01T14:32:00Z",
+      "shippingAddress": "Flat 402, Shanti Vihar Apartments, Phase 2, Bangalore - 560037",
+      "trackingNumber": "TRK-DW88271",
+      "estimatedDelivery": "2026-06-03"
+    },
+    {
+      "id": "ord-102",
+      "customerName": "Sneha Nair",
+      "customerEmail": "sneha.nair@hotmail.com",
+      "items": [
+        {
+          "id": "c2",
+          "name": "Utsav Ganesh Chaturthi Holy Bundle",
+          "type": "combo",
+          "quantity": 2,
+          "price": 949
+        }
+      ],
+      "totalAmount": 1898,
+      "status": "Shipped",
+      "orderType": "Individual",
+      "createdAt": "2026-06-06T09:15:00Z",
+      "shippingAddress": "Villa 14, Lotus Green Enclave, Sector 45, Gurgaon - 122003",
+      "trackingNumber": "TRK-GC11094",
+      "estimatedDelivery": "2026-06-09"
+    }
+  ],
+  "bulkRequests": [
+    {
+      "id": "bulk-201",
+      "companyName": "Zenith Tech Solutions",
+      "contactPerson": "Priya Murthy",
+      "email": "priya.murthy@zenithtech.internal",
+      "phone": "+91 98860 12345",
+      "status": "Quoted",
+      "items": [
+        {
+          "name": "Premium Cashews & Chocolates Mix Combo",
+          "quantity": 250
+        }
+      ],
+      "budgetPerPack": 650,
+      "expectedPackCount": 250,
+      "eventDate": "2026-06-30",
+      "customRequirements": "Each gift box must have Zenith company logo stickers and personalized corporate greeting cards for employees.",
+      "offeredQuoteAmount": 156250,
+      "internalNotes": "Original quote generated on 2026-06-05. Offered special volume discount of 15% on bulk nuts and branded boxes."
+    },
+    {
+      "id": "bulk-202",
+      "companyName": "Rhythm Marketing Corp",
+      "contactPerson": "Arjun Verma",
+      "email": "arjun@rhythm.agency",
+      "phone": "+91 97722 00119",
+      "status": "Pending",
+      "items": [
+        {
+          "name": "Special Traditional Sweets & Brass Oil Lamp Combo",
+          "quantity": 80
+        }
+      ],
+      "budgetPerPack": 1000,
+      "expectedPackCount": 80,
+      "eventDate": "2026-07-15",
+      "customRequirements": "We want half Mysore Pak and half Dry Fruit boxes in each custom combo pack.",
+      "internalNotes": ""
+    }
+  ],
+  "tickets": [
+    {
+      "id": "tkt-301",
+      "customerName": "Vijay Kumar",
+      "email": "vijay.k@gmail.com",
+      "subject": "Shelf-life queries for Kaju Katli in Diwali Chest",
+      "message": "Hi Sharadha Stores, I plan to order 15 boxes of Shubh Diwali Premium Chest contextually for the coming week. What is the shelf life of the sweets and how long will they remain fresh without refrigeration?",
+      "status": "Resolved",
+      "createdAt": "2026-06-04T11:20:00Z",
+      "replies": [
+        {
+          "sender": "Support",
+          "text": "Hello Vijay, thank you for writing in! Our Premium Kaju Katli has a shelf life of 15 days at standard room temperature because we pack them in hyper-hygienic modified atmosphere containers. Kept in dry storage, they remain absolutely perfect. For even longer freshness (up to 25 days), you can store them in normal refrigeration. Let us know if you need any customizations!",
+          "timestamp": "2026-06-04T14:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tkt-302",
+      "customerName": "Karan Johar",
+      "email": "karan.j@karnfilms.com",
+      "subject": "Corporate Bulk Quote status query",
+      "message": "We logged an inquiry for 100 sets of Sweets & Brass Lamp Combo yesterday. When can we expect the official quotation so we can secure the order approval pipeline?",
+      "status": "Open",
+      "createdAt": "2026-06-06T18:05:00Z",
+      "replies": []
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "Can I customize the combo packs on your website?",
+      "answer": "Yes, absolutely! Customers can use our interactive Festival Combo Builder. Simply browse the catalog, click 'Add to Custom Combo', adjust quantities, auto-calculate prices, add a personalized greeting note, select a festive wrap theme, and checkout immediately.",
+      "category": "Combo Pack Customization"
+    },
+    {
+      "id": "faq-2",
+      "question": "What is the minimum volume required for corporate bulk pricing?",
+      "answer": "Our standard corporate price slabs kick in for orders starting at 25 combo packs. For bulk gifts, you can use our exclusive Bulk Enquiry module to specify budgets, customize packages, receive a custom quote, print company branding, and complete a streamlined approval workflow.",
+      "category": "Corporate Buying"
+    },
+    {
+      "id": "faq-3",
+      "question": "How do you guarantee stock and shelf-life validity?",
+      "answer": "Our intelligent inventory engine monitors stock and automatically validates product availability to ensure zero combo creation mismatches. In addition, our systems track batch numbers and shelf-life variables so we never deliver sweets close to their expiry.",
+      "category": "Quality and Logistics"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not-501",
+      "type": "WhatsApp",
+      "recipient": "+91 98860 12345",
+      "title": "Zenith Tech Solutions Quote Generated",
+      "body": "Hello Priya, your custom corporate gift pack quotation of Rs. 1,56,250 is ready! Please review, download, or approve the quotation directly on your dashboard. - Sharadha Stores.",
+      "sentAt": "2026-06-05T12:00:00Z"
+    },
+    {
+      "id": "not-502",
+      "type": "Email",
+      "recipient": "rakesh.sharma@gmail.com",
+      "title": "Your Order #ord-101 has been Delivered!",
+      "body": "Hi Rakesh, great news! Your 'Shubh Diwali Premium Gift Chest' order has been delivered at Bangalore. We hope you love the taste and aesthetics. Wishing you a wonderful celebration! - Sharadha Stores.",
+      "sentAt": "2026-06-03T16:10:00Z"
+    }
+  ]
+}
